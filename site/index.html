@@ -1,4 +1,4 @@
-<title>NBA Home-Court Advantage — A Panel-Data Study</title>
+<title>NBA Home-Court Advantage: A Panel-Data Study</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
   *, *::before, *::after { box-sizing: border-box; }
@@ -35,7 +35,7 @@
 
   <!-- ===== HERO ===== -->
   <section style="max-width: 1080px; margin: 0 auto; padding: 104px 32px 24px;">
-    <div style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #86868b; font-feature-settings: 'tnum';">NBA · 2010–2023 · 16,659 regular-season games</div>
+    <div style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #86868b; font-feature-settings: 'tnum';">NBA · 2010 to 2023 · 16,659 regular-season games</div>
     <h1 style="font-size: clamp(40px, 6.4vw, 76px); font-weight: 800; letter-spacing: -0.035em; line-height: 1.02; margin: 22px 0 0; max-width: 16ch;">Home-court advantage is <span style="color: var(--accent,#2b6cb0);">fading</span>. Did ticket prices break it?</h1>
     <p style="font-size: clamp(17px, 2vw, 21px); color: #6e6e73; max-width: 620px; margin: 26px 0 0; line-height: 1.5;">A panel-data econometric study testing whether the rising cost of an NBA seat, and the quieter, more corporate crowd it buys, explains the measurable decline of home-court advantage.</p>
   </section>
@@ -137,22 +137,22 @@
     <div class="method-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 40px;">
       <div style="border: 1px solid #e8e8ed; border-radius: 18px; padding: 30px 30px; background: #ffffff;">
         <div style="font-size: 13px; font-weight: 700; color: var(--accent,#2b6cb0); font-variant-numeric: tabular-nums;">01</div>
-        <h3 style="font-size: 18px; font-weight: 600; margin: 14px 0 0; letter-spacing: -0.01em;">Acquire — 16,659 real games</h3>
-        <p style="font-size: 14px; color: #6e6e73; margin: 10px 0 0; line-height: 1.55;">Pulled every regular-season team game log 2010–2023 from the official stats.nba.com endpoint, pairing the two team-rows per game into one record. Lockout (2011) and COVID (2020–21) season counts match history, a built-in authenticity check.</p>
+        <h3 style="font-size: 18px; font-weight: 600; margin: 14px 0 0; letter-spacing: -0.01em;">Acquire 16,659 real games</h3>
+        <p style="font-size: 14px; color: #6e6e73; margin: 10px 0 0; line-height: 1.55;">Pulled every regular-season team game log from 2010 to 2023 from the official stats.nba.com endpoint, pairing the two team-rows per game into one record. The lockout (2011) and COVID (2020 and 2021) season counts match history, a built-in authenticity check.</p>
       </div>
       <div style="border: 1px solid #e8e8ed; border-radius: 18px; padding: 30px 30px; background: #ffffff;">
         <div style="font-size: 13px; font-weight: 700; color: var(--accent,#2b6cb0); font-variant-numeric: tabular-nums;">02</div>
-        <h3 style="font-size: 18px; font-weight: 600; margin: 14px 0 0; letter-spacing: -0.01em;">Engineer — dependent variable &amp; controls</h3>
+        <h3 style="font-size: 18px; font-weight: 600; margin: 14px 0 0; letter-spacing: -0.01em;">Engineer the dependent variable and controls</h3>
         <p style="font-size: 14px; color: #6e6e73; margin: 10px 0 0; line-height: 1.55;">Computed Home_Margin per game, derived each team's season win% from the real results (team-quality control), and merged real league-average ticket prices by season.</p>
       </div>
       <div style="border: 1px solid #e8e8ed; border-radius: 18px; padding: 30px 30px; background: #ffffff;">
         <div style="font-size: 13px; font-weight: 700; color: var(--accent,#2b6cb0); font-variant-numeric: tabular-nums;">03</div>
-        <h3 style="font-size: 18px; font-weight: 600; margin: 14px 0 0; letter-spacing: -0.01em;">Identify — fixed effects + lagged instrument</h3>
+        <h3 style="font-size: 18px; font-weight: 600; margin: 14px 0 0; letter-spacing: -0.01em;">Identify with fixed effects and a lagged instrument</h3>
         <p style="font-size: 14px; color: #6e6e73; margin: 10px 0 0; line-height: 1.55;">Team FE absorb permanent arena differences (Denver's altitude, Boston's crowd); Year FE absorb league-wide shifts. Prior-season price serves as a predetermined instrument against reverse causality.</p>
       </div>
       <div style="border: 1px solid #e8e8ed; border-radius: 18px; padding: 30px 30px; background: #ffffff;">
         <div style="font-size: 13px; font-weight: 700; color: var(--accent,#2b6cb0); font-variant-numeric: tabular-nums;">04</div>
-        <h3 style="font-size: 18px; font-weight: 600; margin: 14px 0 0; letter-spacing: -0.01em;">Diagnose — robust standard errors</h3>
+        <h3 style="font-size: 18px; font-weight: 600; margin: 14px 0 0; letter-spacing: -0.01em;">Diagnose with robust standard errors</h3>
         <p style="font-size: 14px; color: #6e6e73; margin: 10px 0 0; line-height: 1.55;">Heteroskedasticity-robust (HC1 / clustered) SEs throughout, so significance claims survive non-constant variance across teams and seasons.</p>
       </div>
     </div>
@@ -170,7 +170,7 @@
     <div style="display: grid; gap: 16px; margin-top: 32px;">
       <div style="display: grid; grid-template-columns: 36px 1fr; gap: 8px; align-items: start; border: 1px solid #e8e8ed; border-radius: 14px; padding: 22px 26px; background:#fff;">
         <div style="font-size: 13px; font-weight: 700; color: var(--accent,#2b6cb0); font-variant-numeric: tabular-nums; padding-top: 2px;">01</div>
-        <div style="font-size: 15px; color: #1d1d1f; line-height: 1.55;">Constructed a panel-data <span style="font-weight:600;">fixed-effects regression</span> on 16,659 real NBA games (2010–2023) pulled programmatically from the official NBA stats API, quantifying a 32% structural decline in home-court advantage.</div>
+        <div style="font-size: 15px; color: #1d1d1f; line-height: 1.55;">Constructed a panel-data <span style="font-weight:600;">fixed-effects regression</span> on 16,659 real NBA games from 2010 to 2023 pulled programmatically from the official NBA stats API, quantifying a 32% structural decline in home-court advantage.</div>
       </div>
       <div style="display: grid; grid-template-columns: 36px 1fr; gap: 8px; align-items: start; border: 1px solid #e8e8ed; border-radius: 14px; padding: 22px 26px; background:#fff;">
         <div style="font-size: 13px; font-weight: 700; color: var(--accent,#2b6cb0); font-variant-numeric: tabular-nums; padding-top: 2px;">02</div>
