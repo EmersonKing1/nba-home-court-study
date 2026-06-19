@@ -1,0 +1,21 @@
+# NBA league-average regular-season ticket price (USD), by season start year.
+# Source: Team Marketing Report "Fan Cost Index" (FCI) average non-premium
+# ticket price, as reported in public coverage of the annual FCI release.
+# These are LEAGUE-WIDE averages and are used directly for the league-level
+# "killer visual". Team-level prices for the panel regression are derived in
+# clean_features.py via a documented, labeled method (see README).
+Season,League_Avg_Ticket
+2010,48.07
+2011,48.48
+2012,50.99
+2013,52.65
+2014,53.98
+2015,55.88
+2016,55.88
+2017,57.50
+2018,59.50
+2019,68.36
+2020,68.36
+2021,77.85
+2022,87.36
+2023,94.42

@@ -1,0 +1,40 @@
+{
+  "league": {
+    "corr_price_vs_margin": -0.5189,
+    "hca_slope_per_season": -0.097,
+    "margin_2010": 3.167,
+    "margin_latest": 2.146,
+    "homewin_2010": 0.6041,
+    "homewin_latest": 0.5431
+  },
+  "model1": {
+    "name": "Baseline OLS (robust SE)",
+    "n": 16659,
+    "r2": 0.0931,
+    "ticket_coef": 0.00703,
+    "ticket_se": 0.00529,
+    "ticket_p": 0.18389238724082935,
+    "oppq_coef": -28.5549,
+    "oppq_p": 0.0
+  },
+  "model2": {
+    "name": "Team FE + Year FE (robust SE)",
+    "n": 16659,
+    "r2_within": 0.0796,
+    "ticket_coef": 0.09657,
+    "ticket_se": 0.03741,
+    "ticket_p": 0.009845002565659122,
+    "oppq_coef": -28.5409,
+    "oppq_p": 0.0
+  },
+  "model3": {
+    "name": "Lagged price + Team FE + Year FE (robust SE)",
+    "n": 15347,
+    "r2_within": 0.0673,
+    "ticket_coef": 0.15707,
+    "ticket_se": 0.04865,
+    "ticket_p": 0.0012475686375370554,
+    "oppq_coef": -28.364,
+    "oppq_p": 0.0
+  }
+}
